@@ -46,7 +46,7 @@ async function OneFunction(param) {
 
         //Adding a link to bentaylor.dev
         var anchor = document.createElement("a");
-        anchor.href = "http://bentaylor.dev";
+        anchor.href = "/";
         anchor.innerText = "Back to BenTaylor.dev";
         body.appendChild(anchor);
 
